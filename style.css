@@ -1,0 +1,8 @@
+.formula { 
+  background-color: rgb(228, 21, 21);
+  color: black;
+  padding: 8px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+}
